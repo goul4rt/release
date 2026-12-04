@@ -1,0 +1,11 @@
+apiVersion: hive.openshift.io/v1
+kind: ClusterImageSet
+metadata:
+  annotations:
+    version_lower: 4.23.0-0
+    version_stream: 4.23.0-0.nightly
+    version_upper: 4.24.0-0
+  name: ocp-release-nightly-sha256-0437b526e47a1b5e254a0fa81fa5905e7926bf9d6ab1fe0ca7d4790860b94026-for-4.23.0-0-to-4.24.0-0
+spec:
+  releaseImage: quay.io/openshift-release-dev/ocp-release-nightly@sha256:0437b526e47a1b5e254a0fa81fa5905e7926bf9d6ab1fe0ca7d4790860b94026
+status: {}

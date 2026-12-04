@@ -19,7 +19,7 @@ spec:
   hibernationConfig:
     resumeTimeout: 20m0s
   imageSetRef:
-    name: ocp-release-nightly-sha256-d485fcdead71aea85f16cbce6268e88f938f5ed43386e96310f60b04207e67ba-for-4.23.0-0-to-4.24.0-0
+    name: ocp-release-nightly-sha256-0437b526e47a1b5e254a0fa81fa5905e7926bf9d6ab1fe0ca7d4790860b94026-for-4.23.0-0-to-4.24.0-0
   installAttemptsLimit: 1
   installConfigSecretTemplateRef:
     name: install-config-aws-us-east-1
